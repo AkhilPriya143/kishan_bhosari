@@ -1,0 +1,46 @@
+/* Logo */
+.logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Active NavLink */
+.active {
+  font-weight: 600;
+  color: #0d6efd !important; /* Bootstrap primary */
+  position: relative;
+}
+
+/* Underline animation for active link */
+.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: #0d6efd;
+  border-radius: 2px;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #0d6efd;
+}
+
+/* Improve spacing between nav items */
+.nav-item {
+  margin: 0 0.25rem;
+}
+
+/* Mobile adjustments */
+@media (max-width: 991px) {
+  .nav-item {
+    margin: 0.25rem 0;
+  }
+
+  .active::after {
+    display: none;
+  }
+}

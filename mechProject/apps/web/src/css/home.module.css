@@ -1,0 +1,109 @@
+/* Each carousel item is a fixed card */
+.carouselCard {
+  max-width: 900px;
+  margin: 0 auto; /* center card */
+  background: #ffffff;
+  /* border-radius: 16px; */
+  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); */
+  padding: 2rem;
+}
+
+/* Flex container for image + description */
+.carouselContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  min-height: 350px; /* keeps card height consistent */
+  flex-wrap: wrap;
+}
+
+/* Image wrapper ensures image is centered */
+.carouselImageWrapper {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carouselImage {
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  border-radius: 12px;
+  /* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); */
+}
+
+/* Product info next to image */
+.productInfo {
+  flex: 1 1 45%;
+  /* background: #f8f9fa; */
+  padding: 1.5rem;
+  border-radius: 12px;
+  /* box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06); */
+}
+
+.productTitle {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #0d6efd;
+}
+
+.productDescription {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Carousel controls */
+.control {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 45%;
+  z-index: 10;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.control:hover {
+  background: rgba(0, 0, 0, 0.55);
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.arrow {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* Responsive: stack vertically on small screens */
+@media (max-width: 768px) {
+  .carouselContent {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .carouselImage {
+    max-height: 220px;
+  }
+
+  .productInfo {
+    width: 100%;
+  }
+
+  .control {
+    width: 50px;
+    height: 50px;
+  }
+
+  .arrow {
+    font-size: 1.5rem;
+  }
+}

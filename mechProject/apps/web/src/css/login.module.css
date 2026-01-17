@@ -1,0 +1,52 @@
+/* Page container */
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4ff, #e6ebf5);
+  padding: 1rem;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 1.75rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #1f2937;
+}
+
+/* Error */
+.error {
+  font-size: 0.875rem;
+  color: #dc3545;
+  margin-top: 0.25rem;
+}
+
+/* Desktop centering only */
+@media (min-width: 768px) {
+  .page {
+    align-items: center;
+  }
+}
+
+/* Small phones */
+@media (max-width: 360px) {
+  .card {
+    padding: 1.25rem;
+  }
+
+  .title {
+    font-size: 1.1rem;
+  }
+}
